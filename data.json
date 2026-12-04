@@ -1,0 +1,64 @@
+[
+  {
+    "name": "Anuj mishra",
+    "age": 21,
+    "Phone": 6269573625,
+    "email": "anujmishra626957@gmail.com",
+    "pin": 1234,
+    "accountNo": "6z)36e",
+    "balance": 900,
+    "transactions": [
+      {
+        "time": "04 Dec 2026, 23:56",
+        "type": "Deposit",
+        "amount": 1000,
+        "balance_after": 1000
+      },
+      {
+        "time": "04 Dec 2026, 23:56",
+        "type": "Withdrawal",
+        "amount": 200,
+        "balance_after": 800
+      },
+      {
+        "time": "04 Dec 2026, 23:58",
+        "type": "Deposit",
+        "amount": 100,
+        "balance_after": 900
+      }
+    ]
+  },
+  {
+    "name": "Anuj Mishra",
+    "age": 23,
+    "Phone": 6269573625,
+    "email": "anujmishra626957@gmail.com",
+    "pin": 1234,
+    "accountNo": "0_i73b",
+    "balance": 0,
+    "transactions": []
+  },
+  {
+    "name": "Anuj Mishra",
+    "age": 21,
+    "Phone": 6269573625,
+    "email": "anujmishra626957@gmail.com",
+    "pin": 1234,
+    "accountNo": "2^ms57",
+    "balance": 500,
+    "transactions": [
+      {
+        "time": "05 Dec 2026, 00:06",
+        "type": "Deposit",
+        "amount": 1000,
+        "balance_after": 1000
+      },
+      {
+        "time": "05 Dec 2026, 00:06",
+        "type": "Withdrawal",
+        "amount": 500,
+        "balance_after": 500
+      }
+    ]
+  }
+]
